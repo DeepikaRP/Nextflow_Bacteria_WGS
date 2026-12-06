@@ -27,6 +27,9 @@ The goal is to improve workflow reproducibility, process management, and scalabi
 │   ├── FASTQC.nf
 │   ├── FASTP.nf
 │   └── REF_INDEX.nf
+│   └── ALIGN.nf
+│   └── BCFTOOLS.nf
+│   └── SNPEFF.nf
 ├── data/           
 ├── results/        # Generated outputs; not committed to GitHub
 └── README.md
